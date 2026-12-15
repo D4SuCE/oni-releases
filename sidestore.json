@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "3.8.1",
+          "buildVersion": "331",
+          "date": "2026-12-15T15:24:49.213Z",
+          "localizedDescription": "Исправлено\n- После перехода из «Мне нравится» или другого плейлиста «Моя волна» переключается на следующую песню, даже если в плейлисте включён повтор одного трека.",
+          "downloadURL": "https://github.com/D4SuCE/oni-releases/releases/download/v3.8.1/Oni-3.8.1.ipa",
+          "size": 5439133,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "3.8.0",
           "buildVersion": "329",
           "date": "2026-12-12T09:15:00.794Z",
