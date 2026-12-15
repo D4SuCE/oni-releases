@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "3.8.2",
+          "buildVersion": "336",
+          "date": "2026-12-15T21:48:09.718Z",
+          "localizedDescription": "Исправлено\n- Oni открывает сохранённую коллекцию сразу, если устройство без сети, и через пять секунд, если Яндекс Музыка не отвечает. Скачанные треки можно слушать, а при возвращении связи приложение само подключается.",
+          "downloadURL": "https://github.com/D4SuCE/oni-releases/releases/download/v3.8.2/Oni-3.8.2.ipa",
+          "size": 5439623,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "3.8.1",
           "buildVersion": "331",
           "date": "2026-12-15T15:24:49.213Z",
