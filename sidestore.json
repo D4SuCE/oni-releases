@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "3.9.1",
+          "buildVersion": "350",
+          "size": 7995239,
+          "downloadURL": "https://github.com/D4SuCE/oni-releases/releases/download/v3.9.1/Oni-3.9.1.ipa",
+          "date": "2026-12-21T10:43:16.124Z",
+          "localizedDescription": "Исправлено\n- На главной в теме «Аканэ» буквы в названии трека видны целиком. На Windows при наведении на кнопку воспроизведения больше не обрезается левый край красного круга.",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "3.9.0",
           "buildVersion": "348",
           "size": 7995240,
