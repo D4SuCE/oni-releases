@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "3.9.2",
+          "buildVersion": "352",
+          "size": 7995717,
+          "downloadURL": "https://github.com/D4SuCE/oni-releases/releases/download/v3.9.2/Oni-3.9.2.ipa",
+          "date": "2027-01-01T10:24:32.649Z",
+          "localizedDescription": "Исправлено\n- Windows. Если поставить или снять лайк на телефоне, открытый список «Мне нравится» на компьютере обновится сам. Перезапускать Oni больше не нужно.\n- Windows. В теме «Аканэ» большой плеер теперь сохраняет выбранную прозрачность окна, в том числе с живой обложкой.",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "3.9.1",
           "buildVersion": "350",
           "size": 7995239,
